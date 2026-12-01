@@ -4,6 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Sornalatha Mahendran – Frontend Engineer</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap">
 <style>
 :root{--bg:#fbfaf8;--surface:#ffffff;--text:#1d2327;--muted:#5d676e;--line:#e4e1db;--accent:#0f766e;--accent-bg:#e3f3f1;
 box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
@@ -11,34 +12,35 @@ box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:en
 :root[data-theme="dark"]{--bg:#14181a;--surface:#1c2124;--text:#e9ecee;--muted:#9aa5ab;--line:#2c3337;--accent:#4fd1c5;--accent-bg:#17302e}
 html{scroll-padding-top:env(safe-area-inset-top,0px);scroll-behavior:smooth}
 *{box-sizing:border-box}
-body{margin:0;background:var(--bg);color:var(--text);font:16px/1.65 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+body{margin:0;background:var(--bg);color:var(--text);font:15px/1.5 "Inter",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
 .wrap{max-width:860px;margin:0 auto;padding:0 20px}
-nav{display:flex;gap:18px;flex-wrap:wrap;padding:18px 0;font-size:14px}
+nav{display:flex;gap:18px;flex-wrap:wrap;padding:12px 0;font-size:14px}
 nav a{color:var(--muted);text-decoration:none}
 nav a:hover{color:var(--accent)}
-.hero{padding:48px 0 36px}
+.hero{padding:28px 0 22px}
 .hero p.kicker{color:var(--accent);font-weight:600;letter-spacing:.04em;margin:0 0 8px;font-size:14px}
 h1{font-size:clamp(2rem,6vw,3rem);line-height:1.15;margin:0 0 14px}
-.hero p.lead{font-size:1.1rem;color:var(--muted);max-width:60ch;margin:0 0 24px}
+.hero p.lead{font-size:1.1rem;color:var(--muted);max-width:60ch;margin:0 0 18px}
 .btn{display:inline-block;background:var(--accent);color:var(--bg);padding:10px 20px;border-radius:8px;text-decoration:none;font-weight:600;margin-right:10px}
 .btn.alt{background:transparent;color:var(--accent);border:1px solid var(--accent)}
-section{padding:36px 0;border-top:1px solid var(--line)}
-h2{font-size:1.3rem;margin:0 0 18px}
+section{padding:22px 0;border-top:1px solid var(--line)}
+h2{font-size:1.25rem;margin:0 0 12px}
 .stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px;margin-top:8px}
 .stat{background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:14px}
 .stat b{display:block;font-size:1.5rem;color:var(--accent)}
 .stat span{color:var(--muted);font-size:14px}
 .chips{display:flex;flex-wrap:wrap;gap:8px}
 .chips span{background:var(--accent-bg);color:var(--accent);padding:4px 12px;border-radius:999px;font-size:14px}
-.group{margin-bottom:16px}
+.group{margin-bottom:10px}
 .group h3{font-size:.85rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin:0 0 8px}
-.job{margin-bottom:26px}
+.job{margin-bottom:16px}
 .job h3{margin:0;font-size:1.05rem}
 .job .meta{color:var(--muted);font-size:14px;margin-bottom:8px}
 ul{margin:0;padding-left:20px}
-li{margin-bottom:6px}
+p{margin:0 0 10px}
+li{margin-bottom:3px}
 .cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:14px}
-.card{background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:16px}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:14px}
 .card h3{margin:0 0 4px;font-size:1rem}
 .card p{margin:0 0 10px;color:var(--muted);font-size:15px}
 .card small{color:var(--accent);font-size:13px}
@@ -70,10 +72,10 @@ a.link{color:var(--accent)}
 
 <section id="skills">
 <h2>Skills</h2>
-<div class="group"><h3>Frontend</h3><div class="chips"><span>React</span><span>Angular</span><span>Next.js</span><span>Vue.js</span><span>TypeScript</span><span>JavaScript</span><span>Redux</span><span>HTML &amp; CSS</span></div></div>
+<div class="group"><h3>Frontend</h3><div class="chips"><span>React</span><span>Angular</span><span>Next.js</span><span>Vue.js</span><span>TypeScript</span><span>JavaScript</span><span>Redux</span><span>Tailwind CSS</span><span>Bootstrap</span><span>Material UI</span><span>HTML &amp; CSS</span></div></div>
 <div class="group"><h3>Mobile</h3><div class="chips"><span>React Native</span><span>App Store releases</span><span>Google Play releases</span></div></div>
-<div class="group"><h3>Design and integrations</h3><div class="chips"><span>Figma</span><span>Responsive UI</span><span>REST APIs</span><span>Axios</span><span>Twilio</span><span>Google Maps</span><span>AG Grid</span></div></div>
-<div class="group"><h3>Tools and cloud</h3><div class="chips"><span>Design systems</span><span>Git &amp; GitHub</span><span>AWS</span><span>Jenkins</span><span>Docker</span><span>Jira</span><span>Claude &amp; Figma MCP</span></div></div>
+<div class="group"><h3>Design and integrations</h3><div class="chips"><span>Figma</span><span>Responsive UI</span><span>Accessibility</span><span>REST APIs</span><span>Axios</span><span>Twilio</span><span>Google Maps</span><span>AG Grid</span></div></div>
+<div class="group"><h3>Tools and cloud</h3><div class="chips"><span>Design systems</span><span>Storybook</span><span>Jest</span><span>Git &amp; GitHub</span><span>AWS</span><span>Jenkins</span><span>Docker</span><span>Jira</span><span>Claude &amp; Figma MCP</span></div></div>
 </section>
 
 <section id="experience">
@@ -98,7 +100,7 @@ a.link{color:var(--accent)}
 <section id="projects">
 <h2>Selected projects</h2>
 <div class="cards">
-<div class="card"><h3>Maersk Training design system</h3><p>A shared library of UI components I proposed and built, published as a private npm package for all Maersk Training applications.</p><small>React · npm · Figma</small></div>
+<div class="card"><h3>Maersk Training design system</h3><p>A shared library of UI components I proposed and built, published as a private npm package for all Maersk Training applications.</p><small>React · Tailwind CSS · Storybook · npm</small></div>
 <div class="card"><h3>Training management platform</h3><p>Admin and learner apps for assigning courses, tracking progress and issuing certificates.</p><small>React · Angular · React Native</small></div>
 <div class="card"><h3>Fleet tracking web app</h3><p>Live vehicle tracking with Google Maps; I led a team of 6 and designed the UX in Figma.</p><small>React · Google Maps · Figma</small></div>
 <div class="card"><h3>E-commerce platforms</h3><p>Responsive storefronts with data grids, payment providers and email templates for a U.S. client.</p><small>React · Redux · AG Grid</small></div>
@@ -126,7 +128,7 @@ a.link{color:var(--accent)}
 <section id="contact">
 <h2>Contact</h2>
 <p>I’m open to new frontend opportunities. The best way to reach me is by email.</p>
-<p><a class="btn" href="mailto:sornalatham97@gmail.com">sornalatham97@gmail.com</a></p>
+<p><a class="btn" href="mailto:sornalatham97@gmail.com">sornalatham97@gmail.com</a><a class="btn alt" href="https://www.linkedin.com/in/sorna-latha-00620616b" target="_blank" rel="noopener">LinkedIn</a></p>
 </section>
 
 <footer>© Sornalatha Mahendran · Frontend Engineer</footer>
